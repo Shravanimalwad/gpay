@@ -1,4 +1,4 @@
-# Google Pay — User Profile Graduation Dashboard
+# Google Pay — User Profile Gradation Dashboard
 
 A responsive React + Vite + Tailwind CSS dashboard inspired by the supplied Google Pay reference screenshots and the accompanying metric specification.
 
