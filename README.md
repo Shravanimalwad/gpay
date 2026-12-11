@@ -1,25 +1,32 @@
-# Google Pay Growth Intelligence Dashboard
+# Google Pay — User Profile Graduation Dashboard
 
-A responsive React + Vite dashboard concept based on the supplied GPay DB metric specification and UI references.
+A responsive React + Vite + Tailwind CSS dashboard inspired by the supplied Google Pay reference screenshots and the accompanying metric specification.
 
 ## Run locally
-1. Install Node.js 20+
-2. `npm install`
-3. `npm run dev`
 
-## Build
-`npm run build`
+```bash
+npm install
+npm run dev
+```
+
+Open the local URL printed by Vite (usually http://localhost:5173).
+
+## Production build
+
+```bash
+npm run build
+npm run preview
+```
 
 ## Deploy to Vercel
-1. Push this folder to a GitHub repository.
-2. In Vercel, choose **Add New → Project** and import the repository.
-3. Framework preset: **Vite**; build command: `npm run build`; output directory: `dist`.
+
+1. Push this project folder to a GitHub repository.
+2. In Vercel, choose **Add New → Project** and import that repository.
+3. Framework preset: **Vite**. Build command: `npm run build`. Output directory: `dist`.
 4. Click **Deploy**.
 
-## Important data note
-All values in this build are illustrative demo data for layout review. The supplied document defines metric formulas, not actual reporting values or a data feed. Replace `src/data.js` with approved AppsFlyer, P360, Google Pay transaction, retention and event data before using this as a live reporting dashboard. The app does not connect to Google Pay or AppsFlyer.
+## Notes
 
-## Metric coverage
-- Level 1: fraud by source/reason, CTIT bands, clean first-transaction event rate, install-to-first-transaction time, acquired user profile.
-- Level 2 (optional): validated first-transaction users, validation rate, transaction count/value, average transaction value, D7/D30 repeat rate, new/reactivated mix.
-- Level 3: D1/D7/D30 retention, D7/D30 uninstall rate, D30/D60/D90 repeat retention, 30-day transaction frequency, M1 high-frequency share, active days, feature adoption.
+- Dashboard figures are illustrative demo data, not live Google Pay or AppsFlyer records.
+- CSV export, date-range selector, source search/filter and dashboard tabs are interactive.
+- Replace the demo arrays in `src/main.jsx` with approved production data/API responses before business use.
